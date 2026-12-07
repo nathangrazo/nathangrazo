@@ -2,8 +2,10 @@
 &nbsp;
 
 <p>
- Passionate about web development, I specialize in crafting seamless user interfaces that blend innovation with usability. With expertise in a variety of technologies, including HTML, CSS, JavaScript, React and beyond, I translate design concepts into captivating digital experiences. I thrive on solving complex challenges and optimizing performance to deliver exceptional results. Embracing continuous learning, I keep in touch with industry trends and best practices, ensuring that every project reflects the latest advancements in technology.
+Full Stack Developer with 5 years of experience building web applications, with a strong focus on front-end and AI applied to software development. I work mainly with JavaScript, TypeScript, React, Next.js, Node.js, PHP and WordPress, turning designs into fast, responsive and accessible interfaces, from motion-rich landing pages to production-ready apps and custom WordPress themes. Lately, I've been building autonomous AI agents to speed up development and maintenance workflows, and I've also mentored junior developers from their first steps to production.
 </p>
+
+<p>🌐 Check out my portfolio: <a href="https://nathangrazo.com">nathangrazo.com</a></p>
 &nbsp;
 
 ## 📱 Connect with me:
@@ -14,8 +16,8 @@
   <a href="https://www.linkedin.com/in/nathangrazo/" target="_blank">
    <img src="./images/icone-linkedin.svg" width="190">
   </a> 
-  <a href="https://api.whatsapp.com/send/?phone=5518996951518">
-   <img src="./images/icone-whatsapp.svg" target="_blank" width="190">
+  <a href="https://api.whatsapp.com/send/?phone=5518996951518" target="_blank">
+   <img src="./images/icone-whatsapp.svg" width="190">
   </a> 
 </div>
 &nbsp;&nbsp;
